@@ -2,7 +2,14 @@
 
 Software architect and builder. 25+ years shipping production systems, now focused on making AI-augmented development real and practical.
 
-Co-Founder at stealth AI startup | Principal Consultant at [SapientsAI](https://github.com/sapientsai) | AI/LLM Instructor
+Founder and principal consultant at [SapientsAI](https://sapientsai.com) | AI/LLM Instructor
+
+## Products
+
+| Product | What it does | Get it |
+|---------|--------------|--------|
+| **[Agent Todo](https://agent-todo.com)** | Microsoft To Do, Google Tasks and Todoist inside your AI assistant | [Claude](https://claude.ai/directory/agent-todo), [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b02304aeaf881918c1e7d17ca73f5a9) |
+| **[Mnemons](https://mnemons.com)** | A fact base for AI assistants: every claim has a source, and you confirm the ones that are facts | [Claude](https://claude.ai/directory/mnemons) |
 
 ## What I Build
 
@@ -11,60 +18,38 @@ Type-safe, composition-first TypeScript libraries that power everything else.
 
 | Project | Description |
 |---------|-------------|
-| **[functype](https://github.com/jordanburke/functype)** | Scala-inspired FP for TypeScript: Option, Either, IO, Task, Validated, pattern matching |
-| **[functype-log](https://github.com/jordanburke/functype-log)** | IO-native logging for the functype ecosystem |
-| **[functype-os](https://github.com/jordanburke/functype-os)** | Functional OS utilities (env, path, fs, platform) |
-| **[eslint-functype](https://github.com/jordanburke/eslint-functype)** | ESLint config + plugin enforcing functype patterns |
+| **[functype](https://functype.org)** | Option, Either, Try, List and IO for TypeScript ([source](https://github.com/jordanburke/functype)) |
+| **[functype-log](https://github.com/jordanburke/functype/tree/main/packages/functype-log)** | IO-native logging for the functype ecosystem |
+| **[functype-os](https://github.com/jordanburke/functype/tree/main/packages/functype-os)** | Functional OS utilities (env, path, fs, platform) |
+| **[eslint-plugin-functype](https://github.com/jordanburke/functype/tree/main/packages/eslint-plugin-functype)** | ESLint plugin enforcing functype patterns |
 | **[ts-builds](https://github.com/jordanburke/ts-builds)** | Standardized build tooling for TypeScript libraries |
 | **[ts-builds-template](https://github.com/jordanburke/ts-builds-template)** | GitHub template for new functype-style libraries |
-| **[typescript-library-template](https://github.com/jordanburke/typescript-library-template)** | Standalone starter for TypeScript libraries |
-| **[ts-case-convert](https://github.com/jordanburke/ts-case-convert)** | Type-safe string case conversion (camelCase, snake_case) |
+| **[ts-case-change](https://github.com/jordanburke/ts-case-change)** | Type-safe string case conversion (camelCase, snake_case) |
 | **[supabase-typed-query](https://github.com/jordanburke/supabase-typed-query)** | Type-safe Supabase query builder |
 
-### MCP Protocol Layer
-An extensive portfolio of Model Context Protocol servers connecting AI agents to real-world services.
+### MCP Servers
+Model Context Protocol servers that connect AI agents to real-world services, most of them built on [SomaMCP](https://github.com/sapientsai/SomaMCP), our framework for writing them.
 
 | Project | Connects AI to... |
 |---------|-------------------|
-| **[reddit-mcp-server](https://github.com/jordanburke/reddit-mcp-server)** | Reddit (posts, comments, search, engagement) |
-| **[joplin-mcp-server](https://github.com/jordanburke/joplin-mcp-server)** | Joplin note-taking (CRUD, search, notebooks) |
+| **[reddit-mcp-server](https://github.com/jordanburke/reddit-mcp-server)** | Reddit (posts, comments, search) |
 | **[microsoft-todo-mcp-server](https://github.com/jordanburke/microsoft-todo-mcp-server)** | Microsoft To Do task management |
-| **[mcp-proxy](https://github.com/jordanburke/mcp-proxy)** | HTTP/SSE proxy for stdio MCP servers |
-| **[dakboard-mcp-server](https://github.com/jordanburke/dakboard-mcp-server)** | DAKboard display and dashboard management |
-| **[duckpond-mcp-server](https://github.com/jordanburke/duckpond-mcp-server)** | Per-user DuckDB analytics for AI agents |
-| **[agent-todo](https://github.com/sapienapps/agent-todo)** | Multi-provider task management agent |
+| **[joplin-mcp-server](https://github.com/jordanburke/joplin-mcp-server)** | Joplin note-taking (CRUD, search, notebooks) |
+| **[microsoft365-mcp-server](https://github.com/sapientsai/microsoft365-mcp-server)** | Microsoft 365: mail, calendar, files, Teams and more |
+| **[openfda-mcp-server](https://github.com/sapientsai/mcp-servers/tree/main/servers/openfda)** | FDA drug, device and recall data |
+| **[patents-mcp-server](https://github.com/sapientsai/mcp-servers/tree/main/servers/patents)** | USPTO, EPO and Google Patents |
+| **[dokploy-mcp-server](https://github.com/sapientsai/mcp-servers/tree/main/servers/dokploy)** | Dokploy deployment management |
 
-**SapientsAI MCP Servers** (via [SapientsAI](https://github.com/sapientsai)):
+More in [sapientsai/mcp-servers](https://github.com/sapientsai/mcp-servers), and an overview at [sapientsai.com](https://sapientsai.com/mcp-servers/).
 
-*Life Sciences & Healthcare:*
-
-| Project | Domain |
-|---------|--------|
-| **[somamcp](https://github.com/sapientsai/somamcp)** | Soma life sciences data |
-| **[openfda-mcp-server](https://github.com/sapientsai/openfda-mcp-server)** | FDA drug, device, and recall data |
-| **[ncats-translator-mcp](https://github.com/sapientsai/ncats-translator-mcp)** | NCATS biomedical knowledge translator |
-
-*Business, Legal & Productivity:*
-
-| Project | Domain |
-|---------|--------|
-| **[ms-365-mcp-server](https://github.com/sapientsai/ms-365-mcp-server)** | Microsoft 365 suite (58 tools, 12 domains) |
-| **[patents-mcp-server](https://github.com/sapientsai/patents-mcp-server)** | USPTO patent search and analysis |
-| **[edgartools](https://github.com/sapientsai/edgartools)** | SEC EDGAR financial filings |
-
-*Infrastructure & DevOps:*
-
-| Project | Domain |
-|---------|--------|
-| **[dokploy-mcp-server](https://github.com/sapientsai/dokploy-mcp-server)** | Dokploy PaaS deployment management |
-
-### Utilities
+### Developer Tools
 
 | Project | Description |
 |---------|-------------|
-| **[edl](https://github.com/jordanburke/edl)** | Parse and generate Edit Decision Lists for video editing |
-| **[timecode-converter](https://github.com/jordanburke/timecode-converter)** | SMPTE timecode conversion and manipulation |
-| **[envpkt](https://github.com/jordanburke/envpkt)** | Environment variable packaging tool |
+| **[envpkt](https://envpkt.com)** | Credential lifecycle for AI agents ([source](https://github.com/jordanburke/envpkt)) |
+| **[duckpond](https://github.com/jordanburke/duckpond)** | Multi-tenant DuckDB toolkit over R2 and S3, with an MCP server |
+| **[prosemeter](https://prosemeter.com)** | Deterministic prose scoring ([source](https://github.com/jordanburke/prosemeter)) |
+| **[git2pdf](https://github.com/jordanburke/git2pdf)** | Turn a GitHub repository into a PDF |
 
 ## Technical Focus
 
@@ -72,4 +57,4 @@ An extensive portfolio of Model Context Protocol servers connecting AI agents to
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/jordanhburke/) | [GitHub](https://github.com/jordanburke) | [SapientsAI](https://github.com/sapientsai)
+[LinkedIn](https://www.linkedin.com/in/jordanhburke/) | [GitHub](https://github.com/jordanburke) | [SapientsAI](https://sapientsai.com)
